@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="SmokeTestSuite" verbose="1">
+    <listeners>
+        <listener class-name="core.TestListener"/>
+    </listeners>
+    <test name="LoginTests">
+
+        <classes>
+            <class name="tests.auth.LoginTest"/>
+            <class name="tests.auth.LogoutTest"/>
+
+            <class name="tests.TicketCreationTest"/>
+            <class name="tests.DashboardUtilityTest"/>
+        </classes>
+    </test>
+</suite>

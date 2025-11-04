@@ -1,0 +1,24 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="RegressionSuite" parallel="tests" thread-count="2">
+    <listeners>
+        <listener class-name="core.TestListener"/>
+    </listeners>
+    <test name="ticketManagementTest">
+        <classes>
+            <class name="tests.auth.LoginTest"/>
+            <class name="tests.auth.LogoutTest"/>
+            <class name="tests.TicketCreationTest"/>
+            <class name="tests.DashboardUtilityTest"/>
+        </classes>
+    </test>
+    <test name="TicketManagementFireFox">
+        <parameter name="browser" value="firefox"/>
+        <classes>
+            <class name="tests.auth.LoginTest"/>
+            <class name="tests.auth.LogoutTest"/>
+
+            <class name="tests.TicketCreationTest"/>
+            <class name="tests.DashboardUtilityTest"/>
+        </classes>
+    </test>
+</suite>
